@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мастер Натяжных Потолков | Установка под ключ</title>
+    <!-- Подключение Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fc;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Шапка сайта */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: #ffd700;
+        }
+
+        .phone {
+            font-size: 1.3rem;
+            font-weight: 600;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .phone i {
+            margin-right: 10px;
+            color: #ffd700;
+        }
+
+        .phone:hover {
+            background: rgba(255,255,255,0.3);
+            transform: scale(1.05);
+        }
+
+        /* Главный экран (Hero) */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn i {
+            margin-left: 10px;
+        }
+
+        .btn:hover {
+            background: #ffed4b;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Преимущества */
+        .features {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .feature-card i {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #666;
+        }
+
+        /* Услуги (прайс-лист) */
+        .services {
+            background: #eef2f7;
+            padding: 60px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .price-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .price-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .price-card:hover {
+            transform: scale(1.03);
+        }
+
+        .price-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .price-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .price-header .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .price-header .price small {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .price-body {
+            padding: 30px 20px;
+        }
+
+        .price-body ul {
+            list-style: none;
+        }
+
+        .price-body li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-body i {
+            color: #28a745;
+            margin-right: 10px;
+        }
+
+        /* Калькулятор */
+        .calculator {
+            background: white;
+            padding: 60px 20px;
+        }
+
+        .calc-box {
+            background: #f8f9fa;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .calc-box label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .calc-box input, .calc-box select {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .calc-box input:focus, .calc-box select:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+
+        .result {
+            background: #667eea;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .result span {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffd700;
+        }
+
+        /* Портфолио */
+        .portfolio {
+            background: #eef2f7;
+            padding: 60px 20px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            bottom: -100%;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            bottom: 0;
+        }
+
+        /* Форма обратной связи */
+        .contact {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        .contact-form h3 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 15px;
+            background: #ffd700;
+            color: #333;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: #ffed4b;
+        }
+
+        /* Футер */
+        .footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .calc-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo"><span>Потолок</span>Мастер</div>
+            <div class="phone">
+                <i class="fas fa-phone-alt"></i> +7 (999) 123-45-67
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Идеальные натяжные потолки <br> за 1 день с гарантией 10 лет</h1>
+            <p>Бесплатный замер и профессиональная консультация. Работаем быстро и чисто!</p>
+            <a href="#contact" class="btn">Заказать бесплатный замер <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="feature-card">
+            <i class="fas fa-tachometer-alt"></i>
+            <h3>Скорость</h3>
+            <p>Монтаж за 2-4 часа. Убираем за собой, не оставляя пыли и мусора.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-gem"></i>
+            <h3>Качество</h3>
+            <p>Только сертифицированные материалы от европейских производителей.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Гарантия</h3>
+            <p>Официальная гарантия на полотно и монтажные работы до 10 лет.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-ruler-combined"></i>
+            <h3>Точность</h3>
+            <p>Современное лазерное оборудование для идеально ровных линий.</p>
+        </div>
+    </section>
+
+    <!-- Услуги и цены -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги и цены</h2>
+            <div class="price-grid">
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Матовые</h3>
+                        <div class="price">от 350 <small>₽/м²</small></div>
+                    </div>
+                    <div class="price-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Классический белый</li>
+                            <li><i class="fas fa-check"></i> Скрывает неровности</li>
+                            <li><i class="fas fa-check"></i> Без бликов</li>
+                            <li><i class="fas fa-check"></i> Экологичность</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Глянцевые</h3>
+                        <div class="price">от 450 <small>₽/м²</small></div>
+                    </div>
+                    <div class="price-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Зеркальный эффект</li>
+                            <li><i class="fas fa-check"></i> Визуально увеличивает</li>
+                            <li><i class="fas fa-check"></i> 150+ оттенков</li>
+                            <li><i class="fas fa-check"></i> Влагостойкость</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Сатиновые</h3>
+                        <div class="price">от 550 <small>₽/м²</small></div>
+                    </div>
+                    <div class="price-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Перламутровый блеск</li>
+                            <li><i class="fas fa-check"></i> Фактура ткани</li>
+                            <li><i class="fas fa-check"></i> Премиум-класс</li>
+                            <li><i class="fas fa-check"></i> Прочность</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Двухуровневые</h3>
+                        <div class="price">от 2500 <small>₽/м²</small></div>
+                    </div>
+                    <div class="price-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Светодиодная подсветка</li>
+                            <li><i class="fas fa-check"></i> Зонирование</li>
+                            <li><i class="fas fa-check"></i> Любая геометрия</li>
+                            <li><i class="fas fa-check"></i> Дизайн-проект</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор стоимости -->
+    <section class="calculator">
+        <div class="container">
+            <h2 class="section-title">Калькулятор стоимости</h2>
+            <div class="calc-box">
+                <label for="area">Площадь комнаты (м²)</label>
+                <input type="number" id="area" placeholder="Например, 18" value="18">
+
+                <label for="type">Тип полотна</label>
+                <select id="type">
+                    <option value="350">Матовый (350 ₽/м²)</option>
+                    <option value="450">Глянцевый (450 ₽/м²)</option>
+                    <option value="550" selected>Сатиновый (550 ₽/м²)</option>
+                    <option value="2500">Двухуровневый (2500 ₽/м²)</option>
+                </select>
+
+                <label for="lights">Количество светильников (шт)</label>
+                <input type="number" id="lights" placeholder="Например, 6" value="6">
+
+                <button class="btn" id="calculateBtn" style="width: 100%;">Рассчитать</button>
+
+                <div class="result" id="result">
+                    Примерная стоимость: <span id="priceValue">12 900</span> ₽
+                </div>
+                <p style="text-align: center; margin-top: 15px; color: #666; font-size: 0.9rem;">*Точная цена после замера</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Наши работы</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Потолок в гостиной">
+                    <div class="portfolio-overlay">
+                        <h4>Гостиная с подсветкой</h4>
+                        <p>Глянцевый, 25 м²</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Потолок в спальне">
+                    <div class="portfolio-overlay">
+                        <h4>Спальня "Звездное небо"</h4>
+                        <p>Сатиновый с фотопечатью</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Потолок в ванной">
+                    <div class="portfolio-overlay">
+                        <h4>Ванная комната</h4>
+                        <p>Влагостойкий глянец</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Двухуровневый потолок">
+                    <div class="portfolio-overlay">
+                        <h4>Двухуровневый</h4>
+                        <p>С подсветкой по периметру</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Свяжитесь с нами</h2>
+            <div class="contact-form">
+                <h3>Заказать бесплатный замер</h3>
+                <form id="contactForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Номер телефона" required>
+                    <textarea placeholder="Адрес или вопрос (необязательно)"></textarea>
+                    <button type="submit">Отправить заявку</button>
+                </form>
+                <p style="text-align: center; margin-top: 20px; font-size: 0.9rem;">Нажимая кнопку, вы соглашаетесь на обработку данных</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <p>© 2024 ПотолокМастер. Все права защищены.</p>
+        <p style="margin-top: 10px; opacity: 0.7;">Работаем по всей области | <i class="fas fa-envelope"></i> info@potolokmaster.ru</p>
+    </footer>
+
+    <!-- Скрипты для калькулятора -->
+    <script>
+        // Простой калькулятор стоимости
+        document.getElementById('calculateBtn').addEventListener('click', function() {
+            // Получаем значения
+            let area = parseFloat(document.getElementById('area').value) || 0;
+            let pricePerM2 = parseFloat(document.getElementById('type').value) || 0;
+            let lights = parseInt(document.getElementById('lights').value) || 0;
+
+            // Стоимость монтажа светильника (примерно 500 руб)
+            let lightCost = lights * 500;
+
+            // Итог
+            let total = (area * pricePerM2) + lightCost;
+
+            // Показываем результат
+            document.getElementById('priceValue').textContent = Math.round(total);
+        });
+
+        // Запускаем расчет при загрузке страницы для начальных значений
+        window.onload = function() {
+            document.getElementById('calculateBtn').click();
+        };
+
+        // Простая обработка отправки формы (чтобы страница не перезагружалась)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
